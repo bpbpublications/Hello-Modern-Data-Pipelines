@@ -1,0 +1,6 @@
+pyspark>=3.3.0,<4.0.0
+pyyaml
+confluent-kafka[jsonschema]
+attrs
+referencing
+jsonschema

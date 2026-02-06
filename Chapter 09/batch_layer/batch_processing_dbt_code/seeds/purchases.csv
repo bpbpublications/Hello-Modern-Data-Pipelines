@@ -1,0 +1,11 @@
+purchase_id,customer_id,product_id,purchase_amount,timestamp,payment_method
+txn_1001,cust_1001,prod_101,49.99,2025-07-01T10:15:00Z,credit_card
+txn_1002,cust_1002,prod_102,19.99,2025-07-01T11:20:00Z,paypal
+txn_1003,cust_1003,prod_103,5.99,2025-07-01T12:05:00Z,debit_card
+txn_1004,cust_1004,prod_104,99.99,2025-07-01T13:45:00Z,credit_card
+txn_1005,cust_1005,prod_105,15.00,2025-07-01T14:00:00Z,wallet
+txn_1006,cust_1001,prod_106,25.00,2025-07-01T14:30:00Z,paypal
+txn_1007,cust_1006,prod_107,49.00,2025-07-01T15:10:00Z,debit_card
+txn_1008,cust_1007,prod_108,8.50,2025-07-01T15:55:00Z,credit_card
+txn_1009,cust_1008,prod_109,120.00,2025-07-01T16:20:00Z,bank_transfer
+txn_1010,cust_1002,prod_110,34.99,2025-07-01T17:00:00Z,credit_card

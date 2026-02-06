@@ -1,0 +1,5 @@
+{"check":"User Data Quality","check_level":"Error","check_status":"Error","constraint":"SizeConstraint(Size(None))","constraint_status":"Success","constraint_message":""}
+{"check":"User Data Quality","check_level":"Error","check_status":"Error","constraint":"CompletenessConstraint(Completeness(user_id,None))","constraint_status":"Success","constraint_message":""}
+{"check":"User Data Quality","check_level":"Error","check_status":"Error","constraint":"UniquenessConstraint(Uniqueness(List(user_id),None))","constraint_status":"Success","constraint_message":""}
+{"check":"User Data Quality","check_level":"Error","check_status":"Error","constraint":"CompletenessConstraint(Completeness(email,None))","constraint_status":"Failure","constraint_message":"Value: 0.8 does not meet the constraint requirement!"}
+{"check":"User Data Quality","check_level":"Error","check_status":"Error","constraint":"ComplianceConstraint(Compliance(country contained in US,IN,UK,`country` IS NULL OR `country` IN ('US','IN','UK'),None))","constraint_status":"Failure","constraint_message":"Value: 0.8 does not meet the constraint requirement!"}

@@ -1,0 +1,11 @@
+product_id,category,price,brand
+prod_101,Books,49.99,ReadMore
+prod_102,Accessories,19.99,TechGear
+prod_103,Snacks,5.99,QuickBite
+prod_104,Electronics,99.99,VoltX
+prod_105,Stationery,15.0,NoteSmart
+prod_106,Fitness,25.0,CorePulse
+prod_107,Clothing,49.0,UrbanWear
+prod_108,Beauty,8.5,GlowUp
+prod_109,Appliances,120.0,HomeEasy
+prod_110,Toys,34.99,FunPlay

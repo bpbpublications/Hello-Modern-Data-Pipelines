@@ -1,0 +1,4 @@
+dbt-core==1.7.9
+dbt-bigquery==1.7.9
+dbt-duckdb==1.7.5
+protobuf>=4.21,<5

@@ -1,0 +1,9 @@
+customer_id,segment,region,registration_date
+cust_1001,premium,North,2023-03-10
+cust_1002,standard,East,2024-01-15
+cust_1003,premium,West,2023-11-20
+cust_1004,standard,South,2024-06-01
+cust_1005,basic,Central,2025-02-12
+cust_1006,premium,North,2023-08-05
+cust_1007,basic,West,2024-11-23
+cust_1008,standard,East,2023-12-01

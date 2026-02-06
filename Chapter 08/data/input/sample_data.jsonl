@@ -1,0 +1,7 @@
+{"event_time":"2025-10-03T07:00:00","user_id":"alice","url":"/home","event_type":"click"}
+{"event_time":"2025-10-03T07:00:01","user_id":"bob","url":"/products/123","event_type":"view"}
+{"event_time":"2025-10-03T07:00:02","user_id":"alice","url":"/cart","event_type":"click"}
+{"event_time":"2025-10-03T07:00:03","user_id":"alice","url":"/checkout","event_type":"view"}
+{"event_time":"2025-10-03T07:00:04","user_id":"carol","url":"/checkout","event_type":"purchase"}
+{"event_time":"2025-10-03T07:00:06","user_id":"bob","url":"/cart","event_type":"click"}
+{"event_time":"2025-10-03T07:00:07","user_id":"bob","url":"/checkout","event_type":"view"}

@@ -1,0 +1,6 @@
+great_expectations==0.17.21
+pyspark==3.2.1
+pydeequ==1.0.1
+jsonschema
+openpyxl
+pyarrow

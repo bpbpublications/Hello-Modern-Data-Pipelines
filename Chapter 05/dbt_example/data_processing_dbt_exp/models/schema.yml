@@ -1,0 +1,15 @@
+# models/staging/schema.yml
+version: 2
+
+sources:
+  - name: raw
+    tables:
+      - name: purchases
+      - name: products
+      - name: customers
+
+models:
+  - name: stg_purchases
+  - name: stg_customers
+  - name: stg_products
+  - name: customer_spend

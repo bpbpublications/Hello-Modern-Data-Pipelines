@@ -1,0 +1,21 @@
+{
+  "kafka_bootstrap": "localhost:9092",
+  "kafka_topic": "clickstream_demo",
+  "kafka_starting_offsets": "earliest",
+
+  "window_ms": 5000,
+  "slide_ms": 5000,
+  "watermark_ms": 2000,
+
+  "checkpoint_location": "checkpoint/clickstream_demo",
+  "sink_console": true,
+  "sink_parquet": "data/output/clickstream_aggregates",
+
+  "timestamp_field": "event_time",
+  "user_field": "user_id",
+  "url_field": "url",
+  "event_field": "event_type",
+
+  "output_mode": "append",
+  "trigger_seconds": 2
+}

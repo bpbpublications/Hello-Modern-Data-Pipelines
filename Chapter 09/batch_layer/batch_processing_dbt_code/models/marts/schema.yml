@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: daily_category_sales
+    description: "Daily rollups by category"
+    columns:
+      - name: category            # <-- this is the CHILD column
+        tests:
+          - not_null
+          - relationships:
+              to: ref('category_sales')   # PARENT relation
+              field: category             # PARENT column
+      - name: dt
+        tests:
+          - not_null
+      - name: revenue
+        tests:
+          - not_null

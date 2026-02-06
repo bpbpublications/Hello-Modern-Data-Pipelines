@@ -1,0 +1,21 @@
+services:
+  dbt:
+    build: .
+    container_name: dbt_duckdb
+    volumes:
+      # Mount dbt project
+      - ./batch_processing_dbt_code:/opt/project/batch_processing_dbt_code:rw
+
+      # Mount streaming outputs (sibling dir)
+      - ../streaming_layer/data/output:/opt/project/streaming_layer/data/output:ro
+
+    working_dir: /opt/project/batch_processing_dbt_code
+    environment:
+      CLICK_STREAM_OUTPUT_PREFIX: /opt/project/streaming_layer/data/output/
+      DUCKDB_DATABASE: /opt/project/batch_processing_dbt_code/data/ecommerce.duckdb
+    command: >
+      bash -lc "
+      dbt deps &&
+      dbt build -s 'path:models/staging/**' &&
+      dbt build -s 'path:models/marts/**'
+      "

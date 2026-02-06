@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: url_counts
+    description: "Streaming view of counts by URL and event_type"
+    columns:
+      - name: url
+        tests:
+          - not_null
+      - name: event_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["view", "add_to_cart", "purchase"]   # <— make sure this is exactly like this
+
+tests:
+  - dbt_utils.expression_is_true:
+      expression: "count(*) > 0"
+      config:
+        severity: warn
